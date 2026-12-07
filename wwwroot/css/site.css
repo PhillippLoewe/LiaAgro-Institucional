@@ -561,19 +561,22 @@
 }
 
 
-/* LIA AGRO — Pioneirismo internacional: halo dourado externo.
-   Preserva o verde interno, o texto, a borda, a posicao e as dimensoes. */
+/* LIA AGRO — Pioneirismo internacional: halo externo dourado refinado.
+   Destaque mais definido nas bordas e difusao leve ao redor, sem alterar
+   fundo verde, tipografia, foto, dimensoes ou posicao do quadro. */
 .hero-home .home-international-highlight {
   box-shadow:
-    0 0 0 1px rgba(241, 203, 112, .24),
-    0 0 17px 3px rgba(232, 178, 65, .32),
-    0 10px 28px rgba(0, 0, 0, .16);
+    0 0 0 1px rgba(255, 217, 131, .46),
+    0 0 12px 2px rgba(248, 194, 75, .46),
+    0 0 29px 7px rgba(228, 167, 46, .27),
+    0 10px 28px rgba(0, 0, 0, .18);
 }
 @media (max-width: 770px) {
   .hero-home .home-international-highlight {
     box-shadow:
-      0 0 0 1px rgba(241, 203, 112, .20),
-      0 0 12px 2px rgba(232, 178, 65, .25),
-      0 8px 20px rgba(0, 0, 0, .14);
+      0 0 0 1px rgba(255, 217, 131, .36),
+      0 0 10px 2px rgba(248, 194, 75, .36),
+      0 0 21px 4px rgba(228, 167, 46, .21),
+      0 8px 20px rgba(0, 0, 0, .15);
   }
 }
