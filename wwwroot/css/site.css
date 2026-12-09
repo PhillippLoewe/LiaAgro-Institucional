@@ -605,3 +605,96 @@
       0 8px 21px rgba(0, 0, 0, .18);
   }
 }
+
+/* LIAAGRO_PRODUTOS_APROVADOS_20261209 */
+/* Apenas o rotulo superior do PROTEGO em laranja; permite quebra do texto no celular. */
+.products-section .protego-card .overline { color: #d96a16; }
+.products-section .product-card .overline { max-width: 100%; text-wrap: balance; }
+
+/* LIAAGRO_ALINHAMENTO_NOMES_PRODUTOS_20261209
+   Padroniza apenas a area dos NOMES dos cartoes clicaveis da HOME.
+   ROCKSIL e uma imagem da marca; PROTEGO e texto. Sem distorcer a imagem.
+   Mantem cores, bordas, sombras, fotos, links e descricoes. */
+.products-section .product-card-copy > .overline {
+  display: flex;
+  align-items: flex-end;
+  min-height: 3.1em;
+  width: 100%;
+}
+.products-section .product-card-copy > h3 {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  height: 66px;
+  min-height: 66px;
+  margin: 14px 0 11px;
+  white-space: nowrap;
+}
+/* PROTEGO: mesma escala visual da marca ROCKSIL. */
+.products-section .protego-card .product-card-copy > h3 {
+  font-size: clamp(32px, 2.7vw, 40px);
+  font-weight: 800;
+  letter-spacing: -.055em;
+}
+.products-section .protego-card .product-card-copy > h3 small {
+  font-size: .48em;
+  line-height: 1;
+  margin-left: .15em;
+  transform: translateY(-.06em);
+}
+/* ROCKSIL: ajusta so a largura, preservando a proporcao original do logo. */
+.products-section .rocksil-card .product-card-copy > h3.rocksil-card-heading {
+  width: 100%;
+  gap: 5px;
+  align-items: center;
+  margin: 14px 0 11px;
+}
+.products-section .rocksil-card .rocksil-card-wordmark {
+  display: block;
+  flex: 0 1 auto;
+  width: min(70%, 195px);
+  max-width: 195px;
+  height: auto;
+  object-fit: contain;
+}
+.products-section .rocksil-card .rocksil-card-heading small {
+  flex: 0 0 auto;
+  font-size: clamp(17px, 1.52vw, 22px);
+  line-height: 1;
+  transform: translateY(7px);
+}
+.products-section .rocksil-card .rocksil-card-heading .registered-mark {
+  right: auto;
+  left: min(68%, 188px);
+  top: 7px;
+}
+@media (max-width: 1060px) {
+  .products-section .protego-card .product-card-copy > h3 { font-size: 33px; }
+  .products-section .rocksil-card .rocksil-card-wordmark { width: min(70%, 185px); }
+  .products-section .rocksil-card .rocksil-card-heading small { font-size: 18px; }
+  .products-section .rocksil-card .rocksil-card-heading .registered-mark { left: min(68%, 178px); }
+}
+@media (max-width: 770px) {
+  .products-section .product-card-copy > h3,
+  .products-section .rocksil-card .product-card-copy > h3.rocksil-card-heading {
+    height: 65px;
+    min-height: 65px;
+  }
+  .products-section .protego-card .product-card-copy > h3 { font-size: clamp(32px, 5vw, 39px); }
+  .products-section .rocksil-card .rocksil-card-wordmark { width: min(70%, 200px); }
+  .products-section .rocksil-card .rocksil-card-heading small { font-size: 20px; }
+  .products-section .rocksil-card .rocksil-card-heading .registered-mark { left: min(68%, 192px); }
+}
+@media (max-width: 480px) {
+  .products-section .product-card-copy > .overline { min-height: 4.2em; }
+  .products-section .product-card-copy > h3,
+  .products-section .rocksil-card .product-card-copy > h3.rocksil-card-heading {
+    height: 59px;
+    min-height: 59px;
+    margin: 10px 0 9px;
+  }
+  .products-section .protego-card .product-card-copy > h3 { font-size: clamp(29px, 8vw, 35px); }
+  .products-section .rocksil-card .rocksil-card-wordmark { width: min(69%, 170px); }
+  .products-section .rocksil-card .rocksil-card-heading small { font-size: 17px; transform: translateY(5px); }
+  .products-section .rocksil-card .rocksil-card-heading .registered-mark { left: min(67%, 165px); top: 6px; }
+}
