@@ -14,7 +14,6 @@
       <span class="eyebrow eyebrow-light">LIA AGRO · @t("products.agri")</span>
       <h1 class="rocksil-word-title" aria-label="ROCKSIL® PLUS">ROCKS<span class="rocksil-letter-i">I<img src="~/images/rocksil-folha-nitida.svg" asp-append-version="true" alt="" aria-hidden="true" width="304" height="215" /></span>L<sup class="registered-mark">®</sup> <span class="rocksil-plus-word">PLUS</span></h1>
       <h2>@d("tagline")</h2>
-      <p>@d("intro.p2")</p>
       <a class="button button-primary" href="#sobre">@t("cta.discover") <span aria-hidden="true">↓</span></a>
     </div>
   </div>
@@ -70,13 +69,12 @@
     <article><span class="rocksil-element-symbol">Mg</span><h3>@(lang switch { "en" => "Magnesium", "es" => "Magnesio", "it" => "Magnesio", "de" => "Magnesium", "fr" => "Magnésium", _ => "Magnésio" })</h3><p>@d("element.mg")</p></article>
     <article><span class="rocksil-element-symbol">Ca</span><h3>@(lang switch { "en" => "Calcium", "es" => "Calcio", "it" => "Calcio", "de" => "Calcium", "fr" => "Calcium", _ => "Cálcio" })</h3><p>@d("element.ca")</p></article>
     <article><span class="rocksil-element-symbol">Ti</span><h3>@(lang switch { "en" => "Titanium", "es" => "Titanio", "it" => "Titanio", "de" => "Titan", "fr" => "Titane", _ => "Titânio" })</h3><p>@d("element.ti")</p></article>
-    <article><span class="rocksil-element-symbol">Fe</span><h3>@(lang switch { "en" => "Iron", "es" => "Hierro", "it" => "Ferro", "de" => "Eisen", "fr" => "Fer", _ => "Ferro" })</h3><p>@d("element.fe")</p></article>
   </div>
 </div></section>
 <section class="section soft-bg"><div class="shell">
   <div class="section-intro"><h2>@d("tech.title")</h2><p class="rocksil-section-lead">@d("tech.composition")</p></div>
   <div class="rocksil-tech-grid rocksil-tech-stacked">
-    <div class="rocksil-composition-wrap"><table class="rocksil-composition"><thead><tr><th scope="col">SiO₂</th><th scope="col">S</th><th scope="col">MgO</th><th scope="col">CaO</th><th scope="col">TiO₂</th><th scope="col">Fe₂O₃</th></tr></thead><tbody><tr><td>7%</td><td>10%</td><td>1%</td><td>1%</td><td>0,34%</td><td>0,16%</td></tr></tbody></table></div>
+    <div class="rocksil-composition-wrap"><table class="rocksil-composition"><thead><tr><th scope="col">SiO₂</th><th scope="col">S</th><th scope="col">MgO</th><th scope="col">CaO</th><th scope="col">TiO₂</th></tr></thead><tbody><tr><td>7%</td><td>10%</td><td>1%</td><td>1%</td><td>0,34%</td></tr></tbody></table></div>
     <div class="rocksil-storage-row">
       <div class="rocksil-storage"><span class="rocksil-storage-icon" aria-hidden="true">⌂</span><div><h3>@d("tech.storage.title")</h3><p>@d("tech.storage")</p></div></div>
       <div class="rocksil-storage"><span class="rocksil-storage-icon" aria-hidden="true">▣</span><div><h3>@d("tech.pack.title")</h3><p>@d("tech.pack")</p></div></div>
@@ -89,7 +87,47 @@
   <div class="rocksil-dose-table"><table><thead><tr><th scope="col">@d("prep.dose")</th><th scope="col">@d("prep.quantity")</th></tr></thead><tbody>
    <tr><th scope="row">0,5%</th><td>500 g</td></tr><tr><th scope="row">1,0%</th><td>1.000 g</td></tr><tr><th scope="row">1,5%</th><td>1.500 g</td></tr><tr><th scope="row">2,0%</th><td>2.000 g</td></tr>
   </tbody></table></div>
-  <div class="rocksil-prep-notes"><p>@d("prep.apply")</p><p>@d("prep.restriction")</p><p>@d("prep.warning")</p></div>
+    <!-- LIA AGRO ROCKSIL: aplicação detalhada e tabela por cultura 09/12/2026 -->
+  <div class="rocksil-application-copy">
+    <h3>@d("use.title")</h3>
+    <p>@d("prep.apply")</p>
+    <p>@d("prep.restriction")</p>
+    <h3>@d("use.important")</h3>
+    <p>@d("use.clean")</p>
+    <p>@d("use.incompatible")</p>
+    <p>@d("prep.warning")</p>
+    <div class="rocksil-is-note">
+      <h3>@d("use.is")</h3>
+      <ul><li>@d("use.point1")</li><li>@d("use.point2")</li><li>@d("use.point3")</li></ul>
+      <p>@d("use.interval")</p>
+    </div>
+  </div>
+  <section class="rocksil-crop-dosage" id="rocksil-crop-dosage" aria-label="@d("dose.title")">
+    <div class="section-intro"><h2>@d("dose.title")</h2></div>
+    <div class="rocksil-dose-scroller" role="region" tabindex="0" aria-label="@d("dose.title")">
+      <table class="rocksil-dose-matrix">
+        <thead>
+          <tr><th rowspan="2" scope="col">@d("dose.cultures")</th><th colspan="2" scope="colgroup">@d("dose.water")</th><th rowspan="2" scope="col">@d("dose.interval")</th><th rowspan="2" scope="col">@d("dose.notes")</th></tr>
+          <tr><th scope="col">@d("dose.seedlings")</th><th scope="col">@d("dose.plants")</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">@d("dose.hort.name")</th><td>0,5%</td><td>1%</td><td>@d("dose.hort.interval")</td><td>@d("dose.hort.notes")</td></tr>
+          <tr><th scope="row">@d("dose.frutas.name")</th><td>1%</td><td>1%</td><td>@d("dose.frutas.interval")</td><td>@d("dose.frutas.notes")</td></tr>
+          <tr><th scope="row">@d("dose.frutiferas.name")</th><td>1%</td><td>1%-1,5%</td><td>@d("dose.frutiferas.interval")</td><td>@d("dose.frutiferas.notes")</td></tr>
+          <tr><th scope="row">@d("dose.citros.name")</th><td>1%</td><td>1%-1,5%</td><td>@d("dose.citros.interval")</td><td>@d("dose.citros.notes")</td></tr>
+          <tr><th scope="row">@d("dose.uva.name")</th><td>1%</td><td>1%-1,5%</td><td>@d("dose.uva.interval")</td><td>@d("dose.uva.notes")</td></tr>
+          <tr><th scope="row">@d("dose.cafe.name")</th><td>1%</td><td>1%-1,5%</td><td>@d("dose.cafe.interval")</td><td>@d("dose.cafe.notes")</td></tr>
+          <tr><th scope="row">@d("dose.graos.name")</th><td>1%</td><td>1%-1,5%</td><td>@d("dose.graos.interval")</td><td>@d("dose.graos.notes")</td></tr>
+          <tr><th scope="row">@d("dose.orn.name")</th><td>0,5%</td><td>1%</td><td>@d("dose.orn.interval")</td><td>@d("dose.orn.notes")</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="rocksil-seed-note"><strong>@d("dose.seed.title"):</strong> @d("dose.seed.text")</p>
+    <p class="rocksil-dose-final">@d("dose.conclusion")</p>
+    <p class="rocksil-dose-legal">@d("dose.disclaimer")</p>
+  </section>
+  <!-- /LIA AGRO ROCKSIL: aplicação detalhada e tabela por cultura -->
+
 </div></section>
 <section class="section soft-bg rocksil-cultures" id="campo"><div class="shell">
   <div class="section-intro rocksil-cultures-intro"><span class="eyebrow">ROCKSIL® PLUS</span><h2>@d("crops.title")</h2><p class="rocksil-section-lead">@d("crops.choose")</p></div>

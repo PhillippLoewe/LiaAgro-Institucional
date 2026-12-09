@@ -698,3 +698,51 @@
   .products-section .rocksil-card .rocksil-card-heading small { font-size: 17px; transform: translateY(5px); }
   .products-section .rocksil-card .rocksil-card-heading .registered-mark { left: min(67%, 165px); top: 6px; }
 }
+
+/* LIA AGRO: ROCKSIL — elementos e fórmula compactos (sem Fe) — 09/12/2026 */
+.rocksil-elements { gap: 14px; }
+.rocksil-elements article { padding: 19px 20px; border-radius: 14px; }
+.rocksil-element-symbol { width: 48px; height: 48px; font-size: 20px; }
+.rocksil-elements h3 { font-size: 19px; margin: 13px 0 7px; }
+.rocksil-elements p { font-size: 13px; line-height: 1.55; }
+.rocksil-tech-stacked .rocksil-composition-wrap { max-width: 820px; margin-inline: auto; }
+.rocksil-tech-stacked .rocksil-composition { font-size: 13px; }
+.rocksil-tech-stacked .rocksil-composition th,
+.rocksil-tech-stacked .rocksil-composition td { padding: 11px 14px; text-align: center; }
+@media (max-width: 480px) {
+  .rocksil-elements { gap: 12px; }
+  .rocksil-elements article { padding: 16px; }
+  .rocksil-tech-stacked .rocksil-composition th,
+  .rocksil-tech-stacked .rocksil-composition td { padding: 10px 9px; }
+}
+
+/* LIA AGRO: nova aplicação e tabela de dosagens ROCKSIL — 09/12/2026 */
+.rocksil-application-copy {max-width:990px;margin:32px auto 32px;color:#34513b;line-height:1.75}
+.rocksil-application-copy h3 {font-size:clamp(19px,2vw,24px);color:#163d2b;margin:23px 0 10px}
+.rocksil-application-copy p {margin:9px 0}
+.rocksil-is-note {margin-top:26px;padding:20px 24px;border:1px solid #d6e3d0;border-radius:16px;background:#f6faf3}
+.rocksil-is-note h3 {margin-top:0}
+.rocksil-is-note ul {padding-left:23px;line-height:1.85;margin:9px 0 12px}
+.rocksil-crop-dosage {margin-top:38px;background:#fff;border:1px solid #e3e9de;border-radius:17px;padding:26px 24px 24px;box-shadow:0 12px 36px rgba(28,64,37,.065)}
+.rocksil-crop-dosage .section-intro {margin-bottom:18px}
+.rocksil-crop-dosage .section-intro h2 {font-size:clamp(25px,3vw,33px);color:#163e26}
+.rocksil-dose-scroller {overflow-x:auto;max-width:100%;border-radius:5px}
+.rocksil-dose-scroller:focus-visible {outline:3px solid #75a843;outline-offset:3px}
+.rocksil-dose-matrix {width:100%;min-width:860px;border-collapse:separate;border-spacing:2px;background:white;table-layout:fixed}
+.rocksil-dose-matrix th,.rocksil-dose-matrix td {padding:13px 12px;text-align:left;vertical-align:middle;font-size:14px;line-height:1.45;border:0}
+.rocksil-dose-matrix thead th {background:#526d16;color:#fff;font-weight:650}
+.rocksil-dose-matrix thead th[colspan] {text-align:center}
+.rocksil-dose-matrix thead tr:nth-child(2) th {text-align:center;padding:9px 8px}
+.rocksil-dose-matrix thead tr:first-child th:first-child {width:17%}
+.rocksil-dose-matrix thead tr:first-child th:nth-child(3) {width:17%}
+.rocksil-dose-matrix thead tr:first-child th:last-child {width:33%}
+.rocksil-dose-matrix tbody td {background:#d8e4eb;color:#20353b}
+.rocksil-dose-matrix tbody th[scope=row] {background:#116892;color:#fff;font-weight:650}
+.rocksil-dose-matrix tbody tr:nth-child(even) td {background:#e5ebeb}
+.rocksil-dose-matrix tbody tr:nth-child(even) th[scope=row] {background:#187ca3}
+.rocksil-dose-matrix tbody td:nth-child(2),.rocksil-dose-matrix tbody td:nth-child(3) {text-align:center}
+.rocksil-seed-note {padding:18px 19px;margin:3px 2px 0;background:#edf1e8;color:#283b2e;font-size:14px;line-height:1.62}
+.rocksil-dose-final {font-weight:700;color:#17462c;margin:20px 0 6px}
+.rocksil-dose-legal {font-size:12px;line-height:1.5;color:#667768;margin:8px 0 0}
+@media(max-width:600px) { .rocksil-crop-dosage {padding:20px 12px 18px} .rocksil-is-note {padding:15px} .rocksil-dose-matrix th,.rocksil-dose-matrix td {padding:11px 9px} }
+
