@@ -746,3 +746,8 @@
 .rocksil-dose-legal {font-size:12px;line-height:1.5;color:#667768;margin:8px 0 0}
 @media(max-width:600px) { .rocksil-crop-dosage {padding:20px 12px 18px} .rocksil-is-note {padding:15px} .rocksil-dose-matrix th,.rocksil-dose-matrix td {padding:11px 9px} }
 
+/* LIAAGRO_PROTEGO_TITULO_SUPERIOR_MAIUSCULO_20261209 */
+/* Somente o texto acima de PROTEGO FL na pagina inicial. */
+.products-section .protego-card .overline {
+    text-transform: uppercase;
+}
